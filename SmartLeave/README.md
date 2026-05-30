@@ -65,5 +65,4 @@ SmartLeave/
 └── README.md
 ```
 
-## License
-MIT License
+
